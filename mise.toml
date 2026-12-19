@@ -1,4 +1,4 @@
 [tools]
 gh = "latest"
-jactionlint = "3.0.0"
+jactionlint = "3.1.0"
 shellcheck = "latest"
