@@ -9,7 +9,7 @@
 # (AGPL-3.0, MIT and Apache-2.0 respectively).
 services:
   grafana:
-    image: grafana/grafana:13.4.0-slim@sha256:d9396b0512fbc30b7512e230982ca9be6462c4db0da3fa541da7f8b346ac82e2
+    image: grafana/grafana:13.4.1-slim@sha256:71d6021847b5a4699e9cc1559a90325e978189fff475cd5008d8e7be248dfe91
     restart: unless-stopped
     ports:
       - "3000:3000"
